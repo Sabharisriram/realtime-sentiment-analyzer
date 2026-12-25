@@ -32,7 +32,7 @@ NewsAPI → Producer → Kafka → Consumer (+ RAG + LLM) → Kafka → Dashboar
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/realtime-sentiment-analyzer.git
+git clone https://github.com/Sabharisriram/realtime-sentiment-analyzer.git
 cd realtime-sentiment-analyzer
 ```
 
@@ -160,31 +160,3 @@ Pull requests welcome! Please ensure:
 - NewsAPI for financial news data
 - Ollama for local LLM inference
 - Confluent for Kafka Docker images
-
-
-## 📁 **Final Project Structure to Upload**
-```
-realtime_sentiment_analyzer/
-├── .gitignore                 # Git ignore file
-├── .env.example              # Environment template
-├── README.md                 # Documentation
-├── docker-compose.yml        # Docker orchestration
-├── dashboard-screenshot.png  # Dashboard preview
-├── producer/
-│   ├── Dockerfile
-│   ├── producer.py
-│   └── requirements.txt
-├── consumer/
-│   ├── Dockerfile
-│   ├── consumer.py
-│   ├── start.sh
-│   └── requirements.txt
-└── dashboard/
-    ├── Dockerfile
-    ├── app.py
-    └── requirements.txt
-```
-
-**NOT UPLOADED** (protected by .gitignore):
-- `.env` - Contains your API key
-- `ollama_models/` - Large model files (~4.7GB)
